@@ -37,11 +37,11 @@ pub fn traitement(p: &Paramcli) {
         let mut fic_old = String::from(&p.fic);
         fic_old.push_str(".old");
         if rename(&p.fic, &fic_old).is_err() {
-            println!("error renaming {} to {} aborting", &p.fic, fic_old);
+            println!("error renaming {} to {} aborting", p.fic, fic_old);
             return;
         }
     } else if remove_file(&p.fic).is_err() {
-        println!("error removing {} aborting", &p.fic);
+        println!("error removing {} aborting", p.fic);
         return;
     }
     if rename(&fic_out, &p.fic).is_err() {

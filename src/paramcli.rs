@@ -79,7 +79,7 @@ impl Paramcli {
         }
         //check if file exists
         if File::open(&fic).is_err() {
-            println!("Error file {} doesn't exists or unereadable", &fic);
+            println!("Error file {} doesn't exists or unereadable", fic);
             help(&name);
         };
         Paramcli {
